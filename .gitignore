@@ -1,0 +1,11 @@
+# object files
+*.o
+
+# dependency files
+*.d
+
+# executável
+a.out
+
+# swap file
+*.swp

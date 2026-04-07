@@ -1,0 +1,4 @@
+
+       The feof() function returns nonzero if the end-of-file indicator is set for stream; otherwise, it returns zero.
+
+       The ferror() function returns nonzero if the error indicator is set for stream; otherwise, it returns zero.
